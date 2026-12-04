@@ -1,0 +1,319 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="theme-color" content="#180811">
+
+    <title>For My Jaan ❤️</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ANIMATED BACKGROUND -->
+
+    <div id="hearts"></div>
+    <div id="burstContainer"></div>
+
+
+    <!-- ==================================
+         PAGE 0: SECRET PASSWORD
+    =================================== -->
+
+    <section class="page active" id="page0">
+
+        <div class="big-emoji">🔐</div>
+
+        <h1>For My Jaan Only ❤️</h1>
+
+        <p>This little world belongs to us.</p>
+
+        <input type="password"
+               id="password"
+               placeholder="Our secret password"
+               autocomplete="off">
+
+        <button onclick="unlock()">
+            Unlock My Heart ❤️
+        </button>
+
+        <p id="error"></p>
+
+    </section>
+
+
+    <!-- ==================================
+         PAGE 1: BEATING HEART
+    =================================== -->
+
+    <section class="page" id="page1">
+
+        <h1>Heyyyyy Meri Jaan ❤️</h1>
+
+        <p>I have something for you...</p>
+
+        <button class="heart"
+                onclick="nextPage(2)">
+            ❤️
+        </button>
+
+        <p>Tap on my heart, Jaan 💕</p>
+
+    </section>
+
+
+    <!-- ==================================
+         PAGE 2: CRYING EMOJIS
+    =================================== -->
+
+    <section class="page" id="page2">
+
+        <div class="crying">🥺 😭 🥺</div>
+
+        <h1>Ab maan bhi jao na, Jaan...</h1>
+
+        <p>
+            How long are you going to stay
+            angry with your idiot? 😭
+        </p>
+
+        <button onclick="nextPage(3)">
+            Please read this, Jaan 🥺
+        </button>
+
+    </section>
+
+
+    <!-- ==================================
+         PAGE 3: FIRST LOVE LETTER
+    =================================== -->
+
+    <section class="page" id="page3">
+
+        <div class="letter">
+
+            <h1>Meri Jaan ❤️</h1>
+
+            
+                <p>
+    Forget everything, Jaan... What I did,
+    what happened, everything.
+    Just come back to me na. 🥺❤️
+                </p>
+            
+
+            <p>
+                What's all this ignoring and
+                not being in the mood to talk?
+            </p>
+
+            <p>
+                I don't want to argue about
+                who's right or wrong.
+                I just miss us.
+            </p>
+
+            <p>
+                Our random talks, your smile,
+                your nonsense and even your
+                little tantrums.
+            </p>
+
+            <p>
+                I know you're upset, but this
+                distance between us doesn't
+                feel right.
+            </p>
+
+            <p>
+                I just want my favourite
+                person back, Meri Jaan. 🥺❤️
+            </p>
+
+        </div>
+
+        <button onclick="nextPage(4)">
+            Click to see our love ❤️
+        </button>
+
+    </section>
+
+
+    <!-- ==================================
+         PAGE 4: OUR FIVE MEMORIES
+    =================================== -->
+
+    <section class="page" id="page4">
+
+        <h1>Our Beautiful Memories ❤️</h1>
+
+        <p>5 Memories, One Love ♾️</p>
+
+        <div class="photo-card" id="photoCard">
+
+            <img id="memoryPhoto"
+                 alt="Our beautiful memory">
+
+            <p id="memoryCaption"></p>
+
+        </div>
+
+        <!-- PHOTO NAVIGATION -->
+
+        <div class="photo-controls">
+
+            <button onclick="previousPhoto()"
+                    aria-label="Previous photo">
+                ❮
+            </button>
+
+            <span id="photoCount">1 / 5</span>
+
+            <button onclick="nextPhoto()"
+                    aria-label="Next photo">
+                ❯
+            </button>
+
+        </div>
+
+        <!-- PHOTO INDICATOR DOTS -->
+
+        <div id="photoDots"></div>
+
+        <p class="swipe-text">
+            Swipe to relive us, Jaan 💕
+        </p>
+
+        <!-- VIDEO BUTTON AFTER FIFTH PHOTO -->
+
+        <button id="videoButton"
+                onclick="nextPage(5)">
+            Now watch our love story ❤️
+        </button>
+
+    </section>
+
+
+    <!-- ==================================
+         PAGE 5: OUR LOVE VIDEO
+    =================================== -->
+
+    <section class="page" id="page5">
+
+        <h1>Look at us, Meri Jaan ❤️</h1>
+
+        <video id="loveVideo"
+               controls
+               playsinline
+               preload="none">
+
+            <source src="assets/love.mp4"
+                    type="video/mp4">
+
+            Your browser does not support
+            this video.
+
+        </video>
+
+        <p>
+            A little reminder of how beautiful
+            we are together. 🫂
+        </p>
+
+        <button onclick="nextPage(6)">
+            One more thing, Jaan ❤️
+        </button>
+
+    </section>
+
+
+    <!-- ==================================
+         PAGE 6: FINAL LOVE LETTER
+    =================================== -->
+
+    <section class="page" id="page6">
+
+        <div class="letter">
+
+            <h1>It's always you, Jaan ❤️</h1>
+
+            <p>
+                We may fight, misunderstand
+                each other and get upset.
+            </p>
+
+            <p>
+                But none of that changes how
+                much you mean to me.
+            </p>
+
+            <p>
+                Ab bas bhi karo na, Meri Jaan.
+            </p>
+
+            <p>
+                I miss you so much. 🥺❤️
+            </p>
+
+        </div>
+
+        <button onclick="nextPage(7)">
+            Last click, promise Jaan 🥺
+        </button>
+
+    </section>
+
+
+    <!-- ==================================
+         PAGE 7: GRAND ROMANTIC FINALE
+    =================================== -->
+
+    <section class="page" id="page7">
+
+        <div class="big-emoji">
+            🫂😘🫂
+        </div>
+
+        <h1>
+            I'M SORRYYYY JAAN 🥺
+        </h1>
+
+        <h2>
+            I LOVEEEE YOUUU SOOO MUCHHH
+            MERI JAAN ❤️
+        </h2>
+
+        <p>
+            Ab gussa chhodo na Jaan,
+            ek tightttt wali hug dedo. 🫂
+        </p>
+
+        <div id="kissMessage">
+            UMHAAAAAAA JAAN 💋
+        </div>
+
+        <button onclick="kissBurst()">
+            Unlimited Hugs & Kisses 💋
+        </button>
+
+        <p>
+            Keep tapping, Jaan 💕
+        </p>
+
+    </section>
+
+
+    <!-- JAVASCRIPT CONNECTION -->
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
