@@ -15,23 +15,23 @@ let currentPhoto = 0;
 
 const photos = [
     {
-        name: "photo1",
+        name: "photo1.jpeg",
         caption: "U remember this day? How shy u were 🤭❤️"
     },
     {
-        name: "photo2",
+        name: "photo2.jpeg",
         caption: "You are my happiness, Jaan 👉👈"
     },
     {
-        name: "photo3",
+        name: "photo3.jpg",
         caption: "Gokarna... Our first pic together 🥹❤️"
     },
     {
-        name: "photo4",
+        name: "photo4.jpeg",
         caption: "Our Pagalpann 🤭❤️"
     },
     {
-        name: "photo5",
+        name: "photo5.jpeg",
         caption: "OUR RUNNING RACE 😂❤️"
     }
 ];
@@ -113,7 +113,7 @@ function nextPage(pageNumber) {
 
 
 // ==========================================
-// PHOTO CARD DISPLAY
+// PHOTO CARD DISPLAY - GITHUB VERSION
 // ==========================================
 
 function showPhoto(direction = "next") {
@@ -124,36 +124,16 @@ function showPhoto(direction = "next") {
 
     const card = document.getElementById("photoCard");
 
-    const extensions = ["jpeg", "jpg", "png", "webp"];
-
-    let attempt = 0;
-
-    // Automatically detect photo format
+    // Load photos directly from GitHub root folder
 
     image.onerror = function() {
 
-        attempt++;
-
-        if (attempt < extensions.length) {
-
-            image.src =
-                "assets/" + photo.name +
-                "." + extensions[attempt];
-
-        } else {
-
-            image.onerror = null;
-
-            image.removeAttribute("src");
-
-            image.alt = "Check filename: " + photo.name;
-        }
+        image.alt = "Unable to load " + photo.name;
     };
 
     image.alt = "Our beautiful memory " + (currentPhoto + 1);
 
-    image.src =
-        "assets/" + photo.name + "." + extensions[0];
+    image.src = "./" + photo.name;
 
 
     // Display romantic caption
